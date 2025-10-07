@@ -7,6 +7,8 @@ import { siteConfig } from "@/config/site"
 import { cn } from "@/lib/utils"
 import { ThemeProvider } from "@/components/theme-provider"
 
+import { WalletProvider } from "../../providers/wallet-provider"
+
 const inter = Inter({ subsets: ["latin"] })
 
 interface RootLayoutProps {
@@ -79,7 +81,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
           enableSystem
           disableTransitionOnChange
         >
-          {children}
+          <WalletProvider>{children}</WalletProvider>
         </ThemeProvider>
       </body>
     </html>
