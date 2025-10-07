@@ -19,7 +19,7 @@ export default function MultiWalletManager() {
       addWallet({
         id: walletId,
         address,
-        connector,
+        connectorId: connector.id,
         provider: "browserExtension",
       })
     }
